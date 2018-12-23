@@ -21,6 +21,6 @@ Supporters will get a licence file to be used with an unlimited number of PC's
 
 ## For commercial use
 
-Ff you are a company, or a university, etc… you need to obtain a custom commercial license, contact me directly for those. 
+If you are a company, or a university, etc… you need to obtain a custom commercial license, contact me directly for those. 
 
 Also you can test the tool for free for up to 30 days.
